@@ -33,7 +33,7 @@ Over time, it evolved into a teaching and lab distribution:
 
 **On-Demand Apps (AppImage Shortcuts):**  
 *Download and run only what you need—keeps the base system under 500MB.*
-- [Agouti Package Manager](https://github.com/PrimeNetwerx/Agouti-Package-Manager) (AppImages)
+- <a href="https://github.com/PrimeNetwerx/Agouti-Package-Manager" target="_blank" rel="noopener noreferrer">Agouti Package Manager</a> (AppImages)
 - Ungoogled Chromium - Open & Secure Web Browser
 - Zen Browser - Modern & Secure Web Browser
 - ibis Office - Lightweight Office Suite
@@ -49,6 +49,6 @@ Over time, it evolved into a teaching and lab distribution:
 
 ## Credits & License
 
-Created and maintained by **[Adrian Dukhie](https://primenetwerx.com/adrian)** of **[PrimeNetwerx](https://primenetwerx.com)**.  
+Created and maintained by <strong><a href="https://primenetwerx.com/adrian" target="_blank" rel="noopener noreferrer">Adrian Dukhie</a></strong> of <strong><a href="https://primenetwerx.com" target="_blank" rel="noopener noreferrer">PrimeNetwerx</a></strong>.  
 
-Licensed under the **[GNU General Public License v3.0](LICENSE)** — free to use, modify, and share, provided attribution is kept and any distributed modifications remain open-source under GPLv3.
+Licensed under the <strong><a href="LICENSE" target="_blank" rel="noopener noreferrer">GNU General Public License v3.0</a></strong> — free to use, modify, and share, provided attribution is kept and any distributed modifications remain open-source under GPLv3.
