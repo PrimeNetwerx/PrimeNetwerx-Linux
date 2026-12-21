@@ -4,41 +4,51 @@
 **Ultra Lightweight, Lightning Fast, Portable & Immutable**  
 **Under 500MB, Linux Learning & Rescue System**
 
-- Based on the Latest Porteus Linux with Cinnamon Desktop.
-- As few changes as possible to the base system.
-- Changes are done through scripts & modules.
-<br>
+- Based on the latest Porteus Linux with Cinnamon Desktop (a familiar, Windows-like layout).
+- Runs live from USB—or completely in RAM via boot option—without touching your hard drive (and still supports installation if needed).
+- Immutable by design: every reboot starts fresh, so it's hard to break while learning.
+- Minimal changes to the base system; customizations are handled through scripts & modules.
 <br>
 
-**Added:**  
-- Additional File System support (for Gparted)
-- clonezilla - Disk Cloning and Imaging
+**Why PrimeNetwerx Linux?**  
+It started as a lean, modern alternative to tools like Parted Magic—which is still great when you need an all-in-one suite, but grew huge and bloated over time. The goal was to keep just the essentials (GParted and a handful of daily tools) in a fast, clean system that looks and feels good to use.
+
+Over time, it evolved into a teaching and lab distribution:
+- **Easy to learn:** Its modular structure makes it approachable for students exploring how Linux works.
+- **Safe lab practice:** With VirtualBox on board, students can spin up VMs to practice partitioning and installing an OS without risking real hardware.
+- **Zero-footprint PXE classrooms:** Boot one machine as a PXE server and have an entire room boot over the network into their own Linux desktop without modifying the host storage.
+- **Ideal for labs, libraries & offices:** Fast, lightweight, and fully functional for everyday browsing and office work on older or shared machines.
+<br>
+
+**Includes:**  
+- GParted with additional file system support - Drive Partitioning & Formatting
+- Clonezilla - Disk Cloning and Imaging
 - nano - CLI Text Editor
 - btop - CLI System Monitor
 - htop - CLI System Monitor
 - axel - Download Accelerator
-- fish shell  -  Friendly CLI Shell
-- hardinfo - System Info and Profiler
+- Fish Shell - Friendly CLI Shell
+- HardInfo - System Info and Profiler
 <br>
 
-**On-Demand AppImage Programs:**
-- AppImage Pool - AppImageHub Package Manager
-- PaleMoon Browser - Small & Secure Browser
+**On-Demand Apps (AppImage Shortcuts):**  
+*Download and run only what you need—keeps the base system under 500MB.*
+- [Agouti Package Manager](https://github.com/PrimeNetwerx/Agouti-Package-Manager) (AppImages)
+- Ungoogled Chromium - Open & Secure Web Browser
 - Zen Browser - Modern & Secure Web Browser
+- ibis Office - Lightweight Office Suite
 - LibreOffice - Full Office Suite
-- OnlyOffice - Full Office Suite
+- OnlyOffice - MS Compatible Office Suite
 - VeraCrypt - File Encryption
 - VirtualBox - VM Hypervisor
-- AppMan - AppImage Package Installer (<a href="https://portable-linux-apps.github.io/apps" target="_blank">Full application list here</a>)
-
-      Usage:   -q‎ ‎ ‎ ‎ Query
-               -l ‎ ‎ ‎ List
-               -i    Install
-               -f    Info
-               -r‎ ‎ ‎ ‎ Remove
-               Eg ‎  "appman -q browser"
-
 
 **Customized Theme & Desktop Effects**
+<br>
 
+---
 
+## Credits & License
+
+Created and maintained by **[Adrian Dukhie](https://primenetwerx.com/adrian)** of **[PrimeNetwerx](https://primenetwerx.com)**.  
+
+Licensed under the **[GNU General Public License v3.0](LICENSE)** — free to use, modify, and share, provided attribution is kept and any distributed modifications remain open-source under GPLv3.
