@@ -12,7 +12,7 @@ It started as a lean, modern alternative to tools like Parted Magic - which is s
 - Runs live from USB—or completely in RAM via boot option—without touching your hard drive (and still supports installation if needed).
 - Immutable by design: every reboot starts fresh, so it's hard to break while learning.
 - Minimal changes to the base system; customizations are handled through scripts & modules.
-- <a href="https://github.com/PrimeNetwerx/Agouti-Package-Manager" target="_blank">Agouti Package Manager</a> (AppImages)
+- [Agouti Package Manager](https://github.com/PrimeNetwerx/Agouti-Package-Manager) (AppImages)
 - Customized Theme & Desktop Effects
 
 **Over time, it evolved into a teaching and lab distribution:**
@@ -33,7 +33,7 @@ It started as a lean, modern alternative to tools like Parted Magic - which is s
 
 ## On-Demand Apps:
 *Download and run on the fly - only when you need it.*
-- <a href="https://github.com/PrimeNetwerx/Agouti-Package-Manager" target="_blank">Agouti Package Manager</a> (AppImages)
+- [Agouti Package Manager](https://github.com/PrimeNetwerx/Agouti-Package-Manager) (AppImages)
 - Ungoogled Chromium - Open & Secure Web Browser
 - Zen Browser - Modern & Secure Web Browser
 - ibis Office - Lightweight Office Suite
@@ -43,6 +43,6 @@ It started as a lean, modern alternative to tools like Parted Magic - which is s
 - VirtualBox - VM Hypervisor
 
 ## Credits & License
-Created and maintained by <strong><a href="https://primenetwerx.com/adrian" target="_blank">Adrian Dukhie</a></strong> of <strong><a href="https://primenetwerx.com" target="_blank">PrimeNetwerx</a></strong>.  
+Created and maintained by [Adrian Dukhie](https://primenetwerx.com/adrian) of [PrimeNetwerx](https://primenetwerx.com).  
 
-Licensed under the <strong><a href="LICENSE" target="_blank">GNU General Public License v3.0</a></strong> — free to use, modify, and share, provided attribution is kept and any distributed modifications remain open-source under GPLv3.
+Licensed under the [GNU General Public License v3.0](LICENSE) - free to use, modify, and share, provided attribution is kept and any distributed modifications remain open-source under GPLv3.
